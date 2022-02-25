@@ -6,3 +6,7 @@
 1. Mango
 ### section 1.2
 Hello
+|Sr.No| names|address|
+|-----|------|-------|
+|1.| Savita|Kle belagavi|
+|2.| Keerthana|Kle belagavi|
